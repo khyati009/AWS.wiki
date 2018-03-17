@@ -1,0 +1,1 @@
+## [AWS Certification Detail](https://aws.amazon.com/certification/)
