@@ -8,6 +8,7 @@ I am listing some advantages of having a [AWS Certification](https://aws.amazon.
 * **Improves skills:** Having an AWS certification helps you to improve your skill set and reduce the risks when implementing an AWS project.
 * **Helps you build the business:** Employers look for AWS certified employees as they help in building a business. It is one of the criteria for higher tier memberships of AWS Partner Network
 * **Huge benefits:** Being a member of the AWS Partner Network helps you get training subsidies, AWS usage credit, market support,etc.
+
 Some other benefits of AWS are listed below:
 
 * You will be in demand in the market: With AWS being the most highly rated certification nowadays, having a AWS certification will gain you a lot of demand in the IT market. Looking at AWS’s growth rate, a certification will fetch you new opportunities and increase your chances of getting hired.
